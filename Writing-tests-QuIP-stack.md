@@ -8,12 +8,14 @@ update /var/www/html/camicroscope/osdCamicroscope_sc.php
  <script src="js/openseadragon/openseadragonzoomlevels.js"></script>
 
 
+
  update /var/www/html/camicroscope/osdCamicroscope.php
 
  <script src="js/openseadragon/openseadragon-bin-2.3.1/openseadragon.js"></script>
  <script src="js/openseadragon/openseadragon-imaginghelper.min.js"></script>
  <script src="js/openseadragon/openseadragon-scalebar.js"></script>
  <script src="js/openseadragon/openseadragonzoomlevels.js"></script>
+
  
 
  
