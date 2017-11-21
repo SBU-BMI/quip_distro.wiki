@@ -1,4 +1,5 @@
 test the OSD latest version for Camicroscope app and camicro segment curation app:
+
 update /var/www/html/camicroscope/osdCamicroscope_sc.php
 
  <script src="js/openseadragon/openseadragon-bin-2.3.1/openseadragon.js"></script>
