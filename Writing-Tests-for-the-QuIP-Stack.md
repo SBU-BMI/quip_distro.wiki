@@ -37,7 +37,7 @@ casper.test.begin('Link to flextables works fine', 3, function suite(test) {
 
 In this simple test we check weather a link to FlexTables exists or not (`test.assertExists('a[href="FlexTables/index.php"]')`). 
 
-Check the capserJS documentation to write more advanced tests, the goal would be to mimick the end user's behavior programatically using casper. 
+Check the [casperJS documentation](http://docs.casperjs.org/en/latest/testing.html) to write more advanced tests, the goal would be to mimic the end user's behavior programatically using casper. 
 
 These tests will be integrated and run on travis CI. 
 
