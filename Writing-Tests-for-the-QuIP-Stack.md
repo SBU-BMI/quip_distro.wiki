@@ -8,7 +8,7 @@ This guide is to document the testing process for camicroscope. This document co
 
 Write tests in the `/tests` directory.
 
-Run `casper test tests/` to run your tests locally.
+Run `casperjs test tests/` to run your tests locally.
 
 # Writing casper tests
 CasperJS's documentation is available [here](http://docs.casperjs.org/en/latest/). It shows how you can use different selectors and trigger user behaviour.
