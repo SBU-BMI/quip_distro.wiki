@@ -1,9 +1,9 @@
-This guide is to document the testing process for camicroscope. This document covers functional tests using [CasperJS](http://casperjs.org/). The tests mimick user behavior like clicking buttons, panning, zooming etc.
+This guide is to document the testing process for camicroscope. This document covers functional tests using [CasperJS](http://casperjs.org/). The tests mimic user behavior like clicking buttons, panning, zooming, etc.
 
 # Setting up the testing environment
 
 * Install Node.js
-* Install [phantomJS](http://phantomjs.org/)
+* Install [PhantomJS](http://phantomjs.org/)
 * Install CasperJS `npm install -g casperjs`
 
 Write tests in the `/tests` directory.
@@ -11,10 +11,10 @@ Write tests in the `/tests` directory.
 Run `casper test tests/` to run your tests locally.
 
 # Writing casper tests
-CasperJS's documentation is available [here](http://docs.casperjs.org/en/latest/). It shows how you can use different selectors and trigger user behaviour
+CasperJS's documentation is available [here](http://docs.casperjs.org/en/latest/). It shows how you can use different selectors and trigger user behaviour.
 
 # Sample test
-The sample [`select.php.js`](https://github.com/SBU-BMI/quip_distro/blob/testing-1/tests/select.php.js) file shows a simple test for the `select.php` page in the QUIP stack.
+The sample [`select.php.js`](https://github.com/SBU-BMI/quip_distro/blob/testing-1/tests/select.php.js) file shows a simple test for the `select.php` page in the QuIP stack.
 
 ```
 var url = "http://localhost/select.php"; //open select.php, change this to http://testserver/select.php while testing against a test server.
@@ -35,9 +35,10 @@ casper.test.begin('Link to flextables works fine', 3, function suite(test) {
     });
 ```
 
-In this simple test we check weather a link to FlexTables exists or not (`test.assertExists('a[href="FlexTables/index.php"]')`). 
+In this simple test, we check whether a link to FlexTables exists or not:
+`test.assertExists('a[href="FlexTables/index.php"]')`
 
-Check the [casperJS documentation](http://docs.casperjs.org/en/latest/testing.html) to write more advanced tests, the goal would be to mimic the end user's behavior programatically using casper. 
+Check the [CasperJS documentation](http://docs.casperjs.org/en/latest/testing.html) to write more advanced tests; the goal would be to mimic the end user's behavior programmatically using casper. 
 
-These tests will be integrated and run on travis CI. 
+These tests will be integrated and run on Travis CI. 
 
