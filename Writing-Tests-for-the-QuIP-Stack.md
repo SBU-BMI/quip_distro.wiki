@@ -22,8 +22,8 @@ var url = "http://localhost/select.php"; //open select.php, change this to http:
 
 casper.test.begin('Link to flextables works fine', 3, function suite(test) {
     casper.start(url, function() {
-        test.assertExists('a[href="FlexTables/index.php"]', "link to camicroscope is found"); //check weather link to flex tables is found
-        this.click('a[href="FlexTables/index.php"]'); //click flex tables link
+        test.assertExists('a[href="/FlexTables/index.php"]', "link to camicroscope is found"); //check whether link to flex tables is found
+        this.click('a[href="/FlexTables/index.php"]'); //click flex tables link
     });
 
     casper.then(function() {
@@ -33,6 +33,7 @@ casper.test.begin('Link to flextables works fine', 3, function suite(test) {
     casper.run(function() {
         test.done();
     });
+});
 ```
 
 In this simple test, we check whether a link to FlexTables exists or not:
