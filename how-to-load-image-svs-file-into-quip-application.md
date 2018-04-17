@@ -19,6 +19,6 @@ Step 5: run follow code to load images
 
 //note: -a 26171da5-da22-4556-bcec-1293f0f23db9  is api key in your viewer container /var/www/html/api.key
 
-Step 6: view your_quip_app_url/FlexTables/index.php  to confirm that image have been loaded.
+Step 6: view your_quip_app_url/FlexTables/index.php  to confirm that images have been loaded.
 
 I already load images to my testing server: http://tahsin175.informatics.stonybrook.edu/FlexTables/index.php
