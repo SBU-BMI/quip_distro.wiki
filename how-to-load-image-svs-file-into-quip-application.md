@@ -1,4 +1,5 @@
 Step 1: down load images from url http://quip2.bmi.stonybrook.edu:4000/
+
        command:  wget -r http://quip2.bmi.stonybrook.edu:4000/
 
 Step 2: move image svs files to your quip distro storage /img folder
