@@ -4,7 +4,8 @@ Step 1: down load images from url http://quip2.bmi.stonybrook.edu:4000/
 
 Step 2: move image svs files to your quip distro storage /img folder
 
-Step 3: run following code to generate input.csv file at /img folder (same folder as step 2)
+Step 3: run following code to generate input.csv file at /img folder (same folder as step 2):
+
        for i in `ls *.svs`; do a=`echo $i | cut -f 1 -d '.'`; echo $a,"default","/data/images/"$i; done >> input.csv 
  
 Step 4: get apy.key from your viewer container /var/www/html/api.key file
