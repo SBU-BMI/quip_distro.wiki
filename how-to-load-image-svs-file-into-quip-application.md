@@ -17,6 +17,6 @@ Step 5: run follow code to load images
 -o http://quip-data:9099/services/Camicroscope_DataLoader/DataLoader/submit/json \
 -a 26171da5-da22-4556-bcec-1293f0f23db9
 
-//note: -a 26171da5-da22-4556-bcec-1293f0f23db9is apikey in your viewer container /var/www/html/api.key
+//note: -a 26171da5-da22-4556-bcec-1293f0f23db9  is apikey in your viewer container /var/www/html/api.key
 
 Step 6: view your_quip_app_url/FlexTables/index.php  to confirm that image have been loaded.
