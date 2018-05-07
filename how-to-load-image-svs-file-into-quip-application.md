@@ -1,4 +1,4 @@
-Step 1: down load images from url http://quip2.bmi.stonybrook.edu:4000/segmentation-tests/images/
+Step 1: download images from url http://quip2.bmi.stonybrook.edu:4000/segmentation-tests/images/
 
     command:  wget -r http://quip2.bmi.stonybrook.edu:4000/segmentation-tests/images/
 
