@@ -4,14 +4,17 @@ Step 2: move image svs or tif files to your quip distro storage /img folder. It 
 
 Step 3: modify and run following code to generate input_<date>.csv (where <date> is todays date in the format yyyy-mm-dd) file at the /img folder (same folder as step 2).  Also replace svs with tif if needed.:  
 
-    for i in `ls *.svs`; do a=`echo $i | cut -f 1 -d '.'`; echo $a,"default","/data/images/"$i; done >> input_<date>.csv 
+    for i in `ls *.svs`; do a=`echo $i | cut -f 1 -d '.'`; \
+     echo $a,"default","/data/images/"$i; done >> input_<date>.csv 
 
 If you are adding multiple subfolders, change the 'ls' command in the for statement to go to the correct subfolder.:
 
-    for i in `ls directory1/*.svs`; do a=`echo $i | cut -f 1 -d '.'`; echo $a,"default","/data/images/"$i; done >> input_<date>.csv 
-    for i in `ls directory2/*.svs`; do a=`echo $i | cut -f 1 -d '.'`; echo $a,"default","/data/images/"$i; done >> input_<date>.csv 
+    for i in `ls directory1/*.svs`; do a=`echo $i | cut -f 1 -d '.'`; \
+     echo $a,"default","/data/images/"$i; done >> input_<date>.csv 
+    for i in `ls directory2/*.svs`; do a=`echo $i | cut -f 1 -d '.'`; \
+     echo $a,"default","/data/images/"$i; done >> input_<date>.csv 
 
-One last example is if you have multires tifs under multiple directories that are under one in your img folder. you can do this:
+One last example is if you have multires tifs under multiple directories that are under one in your img folder. you can do this to cut off the extension and parent directories off the case_id:
 
 for i in `ls newrutgers/*/*-multires.tif`; do a=`echo $i | cut -f 1 -d '.'`; b=`echo $a | cut -f 3 -d '/'`; echo $b,"default","/data/images/"$i; done >> input_<date>.csv
 
