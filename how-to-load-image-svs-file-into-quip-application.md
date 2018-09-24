@@ -1,11 +1,11 @@
 Step 1: download images from where they are stored.  This can be done using whatever method you are comfortable with (i.e. sftp, rsync, etc.)
 
-Step 2: move image svs or tif files to your quip distro storage /img folder. It can be in other directories beneath your img folder, but you must account for that in your input_<date>.csv (see below).
+Step 2: move image svs or tif files to your quip distro storage /img folder. It can be in other directories beneath your img folder, but you must account for that in your input_<<date>>.csv (see below).
 
-Step 3: modify and run following code to generate input_<date>.csv (where <date> is todays date in the format yyyy-mm-dd) file at the /img folder (same folder as step 2).  Also replace svs with tif if needed.:  
+Step 3: modify and run following code to generate input_<<date>>.csv (where <<date>> is todays date in the format yyyy-mm-dd) file at the /img folder (same folder as step 2).  Also replace svs with tif if needed.:  
 
     for i in `ls *.svs`; do a=`echo $i | cut -f 1 -d '.'`; \
-     echo $a,"default","/data/images/"$i; done >> input_<date>.csv 
+     echo $a,"default","/data/images/"$i; done >> input_<<date>>.csv 
 
 If you are adding multiple subfolders, change the 'ls' command in the for statement to go to the correct subfolder.:
 
