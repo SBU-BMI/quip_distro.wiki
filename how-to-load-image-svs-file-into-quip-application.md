@@ -16,7 +16,9 @@ If you are adding multiple subfolders, change the 'ls' command in the for statem
 
 One last example is if you have multires tifs under multiple directories that are under one in your img folder. you can do this to cut off the extension and parent directories off the case_id:
 
-for i in `ls newrutgers/*/*-multires.tif`; do a=`echo $i | cut -f 1 -d '.'`; b=`echo $a | cut -f 3 -d '/'`; echo $b,"default","/data/images/"$i; done >> input_<date>.csv
+    for i in `ls newrutgers/*/*-multires.tif`; do a=`echo $i | cut -f 1 -d '.'`; \
+     b=`echo $a | cut -f 3 -d '/'`; echo $b,"default","/data/images/"$i; done >> \
+     input_<date>.csv
 
 **Note**: Test this line without the ">> input_<date>.csv" to make sure the data is correct.
 
